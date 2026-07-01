@@ -1,0 +1,306 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4efe7;
+  color: #2d241f;
+}
+
+.navbar {
+  height: 44px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 0 32px;
+  background: #2d241f;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.page {
+  padding: 40px;
+}
+
+.home-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.home-actions a {
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #8b5e3c;
+  color: white;
+  text-decoration: none;
+}
+
+.editor-page {
+  min-height: calc(100vh - 44px);
+  padding: 16px 28px;
+}
+
+.editor-header {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-bottom: 18px;
+}
+
+.mode-switch {
+  display: flex;
+  width: fit-content;
+  border: 2px solid #2d241f;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+.mode-switch a {
+  width: 110px;
+  padding: 8px 0;
+  border: none;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+}
+
+.mode-switch .active {
+  background: #a7e916;
+  font-weight: bold;
+}
+
+.editor-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+.editor-top {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.book-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  min-height: 560px;
+  gap: 12px;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+.home-page {
+  padding: 48px;
+}
+
+.hero {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  border: 1px solid #d8c7b2;
+  margin-bottom: 32px;
+}
+
+.hero h1 {
+  margin-top: 0;
+  font-size: 42px;
+}
+
+.create-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 22px;
+  background: #a7e916;
+  color: black;
+  border-radius: 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.journal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.journal-card {
+  background: #fffaf0;
+  border: 2px solid #d8c7b2;
+  border-radius: 20px;
+  padding: 24px;
+  min-height: 230px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.journal-card h2 {
+  margin-top: 0;
+  margin-bottom: 28px;
+}
+
+.journal-card a {
+  display: inline-block;
+  margin-right: 18px;
+  margin-top: 14px;
+  color: #8b5e3c;
+  font-weight: bold;
+}
+
+.journal-card p {
+  margin: 0 0 12px;
+}
+
+.journal-card-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.journal-links {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.journal-links a {
+  color: #8b5e3c;
+  font-weight: bold;
+}
+
+.editor-page h2 {
+  margin: 8px 0 4px;
+  font-size: 22px;
+}
+
+.editor-page p {
+  margin: 0 0 8px;
+}
+
+.editor-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 18px;
+}
+
+.editor-info span {
+  color: #6f6258;
+}
+
+.page-bottom-navigation {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  background: white;
+  padding: 10px 18px;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+  z-index: 10;
+}
+
+.page-bottom-navigation button {
+  border: none;
+  background: #fffaf0;
+  border-radius: 10px;
+  min-width: 36px;
+  height: 34px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.page-bottom-navigation .active-page-number {
+  background: #a7e916;
+}
+
+.preview-book-area {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 600px;
+}
+
+.preview-side-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 54px;
+  height: 54px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: white;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+
+  z-index: 20;
+}
+
+.preview-side-button.left {
+  left: 60px;
+}
+
+.preview-side-button.right {
+  right: 60px;
+}
+
+.rename-journal-button,
+.delete-journal-button {
+  width: 110px;
+  padding: 9px 0;
+  border: none;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.rename-journal-button {
+  background: #8b5e3c;
+  color: white;
+}
+
+.delete-journal-button {
+  background: #d9534f;
+  color: white;
+}
+
+.rename-journal-button:hover,
+.delete-journal-button:hover {
+  opacity: 0.9;
+}

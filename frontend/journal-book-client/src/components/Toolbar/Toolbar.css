@@ -1,0 +1,29 @@
+.toolbar {
+  background: white;
+  border: 2px solid #d8c7b2;
+  border-radius: 18px;
+  padding: 18px;
+  min-height: 420px;
+  width: 220px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toolbar button {
+  padding: 12px;
+  border: 1px solid #d8c7b2;
+  border-radius: 10px;
+  background: #fffaf0;
+  cursor: pointer;
+}
+
+.image-upload-button {
+  padding: 12px;
+  border: 1px solid #d8c7b2;
+  border-radius: 10px;
+  background: #fffaf0;
+  cursor: pointer;
+  text-align: center;
+}

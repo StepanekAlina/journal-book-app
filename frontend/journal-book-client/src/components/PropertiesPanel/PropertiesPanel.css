@@ -1,0 +1,76 @@
+.properties-panel {
+  background: white;
+  border: 2px solid #d8c7b2;
+  border-radius: 18px;
+  padding: 18px;
+  width: 220px;
+  min-height: 420px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.back-to-tools-button {
+  border: none;
+  background: #fffaf0;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.back-to-tools-button:hover {
+  background: #f3ebdf;
+}
+
+.properties-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.properties-content label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.properties-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.properties-content input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d8c7b2;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.delete-button {
+  margin-top: auto;
+
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+
+  background: #d9534f;
+  color: white;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  opacity: 0.9;
+}
